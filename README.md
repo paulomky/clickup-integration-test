@@ -46,4 +46,6 @@ npm start
 
 ## 📋 Funcionalidades
 
+Alteração normal
+
 * [] Funcionalidade 1
